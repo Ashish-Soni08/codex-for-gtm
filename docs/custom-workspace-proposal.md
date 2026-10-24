@@ -2,6 +2,8 @@
 
 Status: proposal, not implemented. Defaults below are our recommendations, not user-approved product details.
 
+**Updated direction from the user:** use existing tools, including Sites for the UI, its native D1 database, and existing Firecrawl for research/enrichment. The local Python/SQLite stack below is retained as an initial proposal, not the chosen hosting architecture. See [verified Firecrawl access](firecrawl-access.md) for execution prices and successful Apollo access tests. No hosted app has been built yet.
+
 ## Goal
 
 Own the interface, data, strategy, and automation around Codex. Replace a fixed GTM SaaS workflow with company-specific instructions and a transparent operating record.

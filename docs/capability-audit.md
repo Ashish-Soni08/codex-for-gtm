@@ -2,6 +2,8 @@
 
 Snapshot: 24 October 2026. Based on the session tool inventory, installed skill files/frontmatter, live plugin-directory discovery, local Codex CLI help, and successful GitHub CLI operations. A listed capability is not proof that every account, data scope, or operation has been authorized or tested.
 
+**Later clarification:** prioritize existing tools: Sites UI and native D1 storage, Codex, and existing Firecrawl. Firecrawl CLI 1.26.22 is authenticated; Apollo company enrichment, people search, and person/work-email enrichment passed live tests after the user accepted provider terms. See [the live access report](firecrawl-access.md). Initial assumptions below about needing local storage or an extra enrichment connection are superseded by this direction.
+
 ## Decision after user clarification
 
 Build around Codex and our own application/data. **No new GTM plugins are required.** Clay and HubSpot were initially suggested before the user clarified this preference; those suggestions are superseded as project dependencies. Neither was installed by this work.

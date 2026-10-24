@@ -15,6 +15,9 @@ The user named **OpenAI** as the example company. We provisionally interpret thi
 - [Skills, plugins, and connection audit](docs/capability-audit.md)
 - [Proposed custom app and OpenAI demo](docs/custom-workspace-proposal.md)
 - [Implementation sequence and demo checks](docs/next-steps.md)
+- [Verified Firecrawl access, prices, and current terms gate](docs/firecrawl-access.md)
+
+Latest hosting direction: use Sites for the custom UI and its native D1 database, with existing Firecrawl for research/enrichment and Codex for the workflow. This supersedes the local-database hosting default in the initial proposal. The app remains unbuilt. Apollo company enrichment, people search, and person/work-email enrichment have now passed live access tests through Firecrawl.
 
 ## Proposed demo
 

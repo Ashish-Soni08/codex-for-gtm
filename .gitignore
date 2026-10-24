@@ -3,6 +3,8 @@
 !.env.example
 .venv/
 .cache/
+.tools/
+.firecrawl/
 __pycache__/
 research/local/
 data/private/
